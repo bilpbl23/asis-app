@@ -1,0 +1,61 @@
+PANDUAN MENJALANKAN ASIS DI LAPTOP WINDOWS
+==========================================
+
+1. EKSTRAK FILENYA
+   - Simpan Asis_Project.zip di laptop (misalnya di Downloads).
+   - Klik kanan > Extract All... > Extract.
+   - Buka folder hasil ekstrak sampai terlihat main.c, build.bat, dan folder public.
+   Penting: jangan jalankan apa pun dari dalam zip. Harus diekstrak dulu.
+
+2. CEK SUDAH PUNYA GCC ATAU BELUM
+   - Tekan tombol Windows, ketik cmd, tekan Enter.
+   - Ketik:  gcc --version
+   - Kalau muncul nomor versi, langsung ke langkah 4.
+   - Kalau muncul "not recognized", lanjut ke langkah 3.
+
+3. INSTALL GCC (sekali saja, butuh internet)
+   a. Buka https://www.msys2.org , download installernya, install.
+      Biarkan lokasinya C:\msys64
+   b. Buka aplikasi "MSYS2 UCRT64" dari menu Start.
+   c. Ketik perintah ini, tekan Enter, lalu jawab Y:
+         pacman -S mingw-w64-ucrt-x86_64-gcc
+   d. Tambahkan ke PATH:
+      - Tekan tombol Windows, ketik: environment variables
+      - Pilih "Edit the system environment variables"
+      - Klik "Environment Variables..."
+      - Di "User variables", pilih Path > Edit > New
+      - Isi:  C:\msys64\ucrt64\bin
+      - Klik OK di semua jendela.
+   e. Tutup cmd, buka lagi, ketik:  gcc --version
+      Harus muncul nomor versi.
+
+4. JALANKAN
+   - Di folder hasil ekstrak, klik dua kali build.bat
+   - Kalau muncul "Windows protected your PC": klik More info > Run anyway.
+   - Browser terbuka otomatis. Kalau tidak, buka: http://localhost:8080
+   - Jangan tutup jendela hitam (cmd) selama aplikasi dipakai.
+     Menutupnya sama dengan mematikan server.
+
+5. COBA (ketik di kolom perintah)
+   tugas laporan UAS deadline besok prioritas tinggi
+   catat makan siang 25rb
+   ingatkan meeting jumat 09.00
+   rekap
+   Lalu tutup jendela hitam, jalankan build.bat lagi.
+   Datanya harus masih ada.
+
+6. KALAU ADA MASALAH
+   - "gcc tidak ditemukan"   : ulangi langkah 3d, lalu buka ulang foldernya.
+                               Kalau masih sama, restart laptop.
+   - "Gagal bind port 8080"  : tutup jendela hitam Asis yang lain. Atau buka cmd
+                               di folder itu, ketik  asis.exe 9000
+                               lalu buka http://localhost:9000
+   - "Permission denied" saat compile : asis.exe masih jalan. Tutup dulu.
+   - Halaman kosong / tidak ditemukan : pastikan folder public satu tempat
+                               dengan asis.exe.
+   - Compile GAGAL           : screenshot semua pesan errornya, kirim balik.
+
+7. SEBELUM PRESENTASI
+   - Baca PENJELASAN.md (bisa dibuka pakai Notepad).
+   - Coba jalankan di laptop yang akan dipakai presentasi.
+   - Jangan di-deploy ke internet, karena belum ada login.
