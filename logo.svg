@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Logo Asis: huruf A dari tanda perintah (chevron) dan kursor -->
+  <rect width="512" height="512" rx="120" fill="#b4f53c"/>
+  <path d="M120 376 L256 120 L392 376" fill="none" stroke="#15210a" stroke-width="60" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="208" y="292" width="96" height="52" rx="26" fill="#15210a"/>
+</svg>
